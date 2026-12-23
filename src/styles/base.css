@@ -6,6 +6,7 @@
   --secondary-peach: #ee9972;
   --secondary-light-peach: #fbdabb;
   --light-gray: #edefee;
+  --dark-gray: #dedede;
   --dark-text: #333333;
   --accent-text: #a4481f;
   --content-width: 75rem;
@@ -130,4 +131,3 @@ ol {
   grid-template-columns: minmax(13rem, 1fr) minmax(0, 1.8fr);
   grid-template-rows: auto 1fr auto;
 }
-

@@ -41,7 +41,6 @@ main {
 .menu-section {
   padding: clamp(1.25rem, 3vw, 2rem);
   border-radius: 0.625rem;
-  background: var(--light-gray);
 }
 .menu-section h2 {
   font-size: 2rem;
@@ -55,8 +54,7 @@ main {
 .menu-section {
   display: grid;
   gap: 1.25rem;
-  background: #ffffff;
-  border: 1px solid var(--light-gray);
+  border: 1px solid var(--dark-gray);
 }
 
 .menu-list {
@@ -208,4 +206,3 @@ main {
   width: 100%;
   margin-top: 0.25rem;
 }
-
