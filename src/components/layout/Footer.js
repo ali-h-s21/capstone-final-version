@@ -13,13 +13,21 @@ function Footer() {
           role="group"
           aria-label="Social media links"
         >
-          <a href="https://www.instagram.com" aria-label="Instagram">
+          <a
+            href="https://www.instagram.com"
+            target="_blank"
+            aria-label="Instagram"
+          >
             ◎
           </a>
-          <a href="https://www.facebook.com" aria-label="Facebook">
+          <a
+            href="https://www.facebook.com"
+            target="_blank"
+            aria-label="Facebook"
+          >
             f
           </a>
-          <a href="https://x.com" aria-label="X">
+          <a href="https://x.com" target="_blank" aria-label="X">
             ×
           </a>
         </div>
@@ -57,10 +65,10 @@ function Footer() {
       <div className="site-footer__column">
         <h2>Contact</h2>
         <p>
-          <a href="tel:+13125550147">(312) 555-0147</a>
+          <a href="tel:+1234567890">(123) 456-7890</a>
         </p>
         <p>
-          <a href="mailto:hello@littlelemon.com">hello@littlelemon.com</a>
+          <a href="mailto:contact@littlelemon.com">contact@littlelemon.com</a>
         </p>
       </div>
 
