@@ -1,0 +1,74 @@
+.site-header {
+  grid-area: header;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 5rem;
+  padding: 1rem clamp(1rem, 3vw, 2rem) 1rem 0;
+}
+
+.site-header img {
+  width: min(100%, 10rem);
+}
+
+.site-nav {
+  grid-area: nav;
+  display: flex;
+  align-items: center;
+  min-height: 5rem;
+  padding-right: var(--page-padding);
+  background: #ffffff;
+}
+
+.site-nav__toggle {
+  display: none;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem clamp(0.75rem, 2vw, 1.75rem);
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav li {
+  flex: 0 0 auto;
+}
+
+.site-nav a,
+.site-footer a {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-nav a {
+  display: block;
+  padding: 0.5rem 0;
+  color: var(--primary-green);
+  font-size: 0.95rem;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: var(--accent-text);
+}
+
+.site-nav a:active,
+.site-footer a:active {
+  color: var(--primary-yellow);
+}
+
+a:focus-visible,
+.button:focus-visible,
+.site-nav__toggle:focus-visible {
+  outline: 3px solid var(--secondary-peach);
+  outline-offset: 3px;
+}

@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700&family=Markazi+Text:wght@500;600;700&display=swap");
+
+:root {
+  --primary-green: #495e57;
+  --primary-yellow: #f4ce14;
+  --secondary-peach: #ee9972;
+  --secondary-light-peach: #fbdabb;
+  --light-gray: #edefee;
+  --dark-text: #333333;
+  --accent-text: #a4481f;
+  --content-width: 75rem;
+  --page-padding: clamp(1rem, 4vw, 4rem);
+  --section-space: clamp(3rem, 7vw, 6rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: var(--primary-yellow);
+  color: var(--dark-text);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--dark-text);
+  background: #ffffff;
+  font-family: "Karla", sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.05;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Markazi Text", Georgia, serif;
+}
+
+h1 {
+  color: var(--primary-yellow);
+  font-size: clamp(3.5rem, 8vw, 4rem);
+  font-weight: 600;
+}
+
+h2 {
+  color: var(--primary-green);
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  font-weight: 600;
+}
+
+h3 {
+  color: var(--dark-text);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+h4,
+h5,
+h6 {
+  color: var(--primary-green);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+p,
+span {
+  font-size: 1rem;
+}
+
+ul,
+ol {
+  padding: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: grid;
+  grid-template-areas: "header nav" "main main" "footer footer";
+  grid-template-columns: minmax(13rem, 1fr) minmax(0, 1.8fr);
+  grid-template-rows: auto 1fr auto;
+}
+
