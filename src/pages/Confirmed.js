@@ -9,12 +9,18 @@ export default function Confirmed() {
       <section className="confirmation">
         <h1>No reservation yet</h1>
         <p>Book a table and your details will show up here.</p>
-        <Link className="button button--primary" to="/reservations">Reserve a table</Link>
+        <Link className="button button--primary" to="/reservations">
+          Reserve a table
+        </Link>
       </section>
     );
   }
 
-  const date = parseDate(booking.date).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+  const date = parseDate(booking.date).toLocaleDateString("en-US", {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+  });
   const details = [
     ["Date", date],
     ["Time", booking.time],
@@ -25,9 +31,13 @@ export default function Confirmed() {
 
   return (
     <section className="confirmation" aria-labelledby="confirmation-title">
-      <span className="success-mark" aria-hidden="true">✓</span>
+      <span className="success-mark" aria-hidden="true">
+        ✓
+      </span>
       <h1 id="confirmation-title">Your table is booked</h1>
-      <p>See you on {date} at {booking.time}.</p>
+      <p>
+        See you on {date} at {booking.time}.
+      </p>
       <dl>
         {details.map(([term, value]) => (
           <div key={term}>
@@ -36,9 +46,13 @@ export default function Confirmed() {
           </div>
         ))}
       </dl>
-      <p>Need to change it? Call <a href="tel:+13125550147">(312) 555-0147</a>.</p>
+      <p>
+        Need to change it? Call <a href="tel:+1234567890">(123) 456-7890</a>.
+      </p>
       <div className="confirmation__actions">
-        <Link className="button button--secondary" to="/menu">Browse the menu</Link>
+        <Link className="button button--secondary" to="/menu">
+          Browse the menu
+        </Link>
         <Link to="/">Back to home</Link>
       </div>
     </section>
